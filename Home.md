@@ -29,6 +29,6 @@ IntelliJ works well as a development IDE, and is already set up in the .gitignor
 ## IntelliJ Setup
 1. Clone Repo
 2. In IntelliJ, install the Scala plugin
-3. In IntelliJ, run `File -> Project from Existing Source` and select the github repo
+3. In IntelliJ, go to`File -> Project from Existing Source` and select the github repo
 4. Make sure AkkaDisaster/src/main is added as a source root
 5. Add a new SBT Run Configuration, with a Task of `Run` and update the VM parameter `-Xmss` to `1024M` (to deal with larger storms, change this if memory issues arise)
