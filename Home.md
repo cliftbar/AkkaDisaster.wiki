@@ -19,7 +19,6 @@ To start the Docker container, run
 ```
 > docker run -d -p 9001:9001 cliftbar/akkadisaster
 ```
-Note that using the master or dev tag is suggested, latest may pull from any branch.
 The DockerHub repo is [here](https://hub.docker.com/r/cliftbar/akkadisaster/).
 
 ### Configuration
